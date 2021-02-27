@@ -1,0 +1,115 @@
+![](https://d19bjv63x2j8ah.cloudfront.net/v2/1/contents/52xlKFaVamQXVz0I/mw1920_mw1920_Screen_Shot_2018-02-05_at_2.14.39_PM.png)
+
+Automation Solution - www.mind-alliance.com
+
+<img src="https://thatshirt.com/wp-content/uploads/2017/12/thatshirt-t-shirt-clip-art-basic-shapes-line_thick_c-671201.jpg" width = "60" height = "30">
+
+David Kamien | CEO | david@mind-alliance.com | <img src="https://clipart.info/images/ccovers/1484942347ios-emoji-telephone-receiver.png" width="22" height="22"> 555-555-5555
+
+<img src="https://thatshirt.com/wp-content/uploads/2017/12/thatshirt-t-shirt-clip-art-basic-shapes-line_thick_c-671201.jpg" width = "60" height = "30">
+
+<br>
+<br>
+
+<b> Business Case </b>
+<br>
+<img src="https://brucejenkinsinsurance.com/images/dividers/Blue-Line-Divider.png" height = "40" width = "1000">
+
+JPMORGAN CHASE, presently have a "Risk & Compliance" SaaS platform catering to ~1 million users with a frequent exponential growth. 
+
+The customers seek answers to their queries related to multiple products the company provides segregated within different departments of the firm.
+
+<br>
+
+<b> Problem Statement </b>
+<br>
+<img src="https://brucejenkinsinsurance.com/images/dividers/Blue-Line-Divider.png" height = "40" width = "1000">
+1. The current system is manual <br>
+        * All the calls are handled by a customer support team. <br>
+        * Vulnerable to human prone errors. <br>
+
+2. Cost Metrics <br>
+        * Support team is expanding every week with increase in users/queries. <br>
+        * Scalability cost is high. <br>
+
+<br>
+
+<b> Goals & Objectives </b>
+<br>
+<img src="https://brucejenkinsinsurance.com/images/dividers/Blue-Line-Divider.png" height = "40" width = "1000">
+<br>
+We help people use technology to generate increased value by sharing knowledge and deriving insights from data.<br>
+Our custom research and knowledge management software solutions, as well as our strategy consulting, helps firms to better understand and <br>
+thus automate their existing process.
+<br>
+<br>
+[AI-Powered Collaboration Between Marketing and Research Services](https://www.mind-alliance.com/ai-powered-collaboration-between-marketing-and-research-services/)
+<br>
+![](https://cdn.shortpixel.ai/client/to_avif,q_glossy,ret_img/https://www.mind-alliance.com/wp-content/uploads/2020/11/research-services-750x465.png)
+
+<br>
+<b> Project Management Plan </b>
+<br>
+<img src="https://brucejenkinsinsurance.com/images/dividers/Blue-Line-Divider.png" height = "40" width = "1000">
+<br>
+<b> Key Stakeholders/Personnel </b>
+<br>
+<br>
+* David Kamien - CEO <br>
+* Nikita Kataria - Sr. Business Analyst 
+
+<br>
+<br>
+
+
+<img id = "team" align="left" src="https://d19bjv63x2j8ah.cloudfront.net/v2/1/contents/Px4iAymxXx1pCoSP/mw1920_mw1920_silhouettes_of_businesspeople.png" width ="500">
+<br>
+<br>
+<br>
+
+The team in mind-alliance can help JPMORGAN CHASE to migrate from <br>
+their human dependent manual platform <br>
+to a powerful, intelligent & error-free automated AI bots system <br>
+available 24*7 for their customers queries. 
+<br style="clear: both;">
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<b> Project Scope </b>
+<br>
+<br>
+The initiation phase will involve a through analysis of the existing system to identify the key-areas such as: <br>
+* Approximate number of queries received in a day for each product/department.
+* Pattern of query traffic throughout the day.
+* Approximate time taken by a support executive to solve a query.
+
+This data will then be used as a baseline to build bots which will serve the following:
+* Frequent similar queries will be ingested into the AI bot system requiring no human support system.
+* A step by step system will be provided for direct queries e.g. user-manual, how-to guides and basic troubleshooting.
+
+<br>
+
+<b> Communication Plan </b>
+<br>
+<br>
+JPMC will be continuously updated with all the latest findings during the initiation phase for:
+<br>
+* How much of the current system can be automated?
+* How much of the human staff can be reduced during each successful release of the project?
+* An entire cost comparison graphs ratio comparing the expected cost savings with human vs bot designed system?
+
+<br>
+
+<b> Timeline </b><br>
+<br>
+A system will be designed to adhere to the detailed discussions of the timelines and milestones project should be able to hit. <br>
+It will include all the deadlines so there is transparency between both parties for agreed proposition.
+
+<br>
+![](https://drive.google.com/uc?export=view&id=1pgjGAeoPWoCCAB6lv45j6fO1AwJKwhY2)
