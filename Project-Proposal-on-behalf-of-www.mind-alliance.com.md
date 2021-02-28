@@ -86,15 +86,23 @@ available 24*7 for their customers queries.
 <br>
 The initiation phase will involve a through analysis of the existing system to identify the key-areas such as: <br>
 * Approximate number of queries received in a day for each product/department.
-* Pattern of query traffic throughout the day.
+* Pattern of query traffic throughout the day, dividing them through products of each department.
 * Approximate time taken by a support executive to solve a query.
 
-This data will then be used as a baseline to build bots which will serve the following:
+This data will then be used as a baseline to build bots which on a high-level will serve the following: <br>
+* The system will be designed with proper division of products within designated departments of the firm.
 * Frequent similar queries will be ingested into the AI bot system requiring no human support system.
 * A step by step system will be provided for direct queries e.g. user-manual, how-to guides and basic troubleshooting.
+* The existing human support staff will also be properly reorganized with expertise in specialized products, thereby increasing productivity.
+* An appointment based system can further be designed where support staff can redirect complex tech queries to core product team.
 
 <br>
+<br>
 
+<b> Next Steps </b>
+<br>
+<img src="https://brucejenkinsinsurance.com/images/dividers/Blue-Line-Divider.png" height = "40" width = "1000">
+<br>
 <b> Communication Plan </b>
 <br>
 <br>
@@ -102,14 +110,33 @@ JPMC will be continuously updated with all the latest findings during the initia
 <br>
 * How much of the current system can be automated?
 * How much of the human staff can be reduced during each successful release of the project?
+* How much of human productivity can be expected to increase with planned reorganization?
 * An entire cost comparison graphs ratio comparing the expected cost savings with human vs bot designed system?
 
 <br>
 
 <b> Timeline </b><br>
 <br>
-A system will be designed to adhere to the detailed discussions of the timelines and milestones project should be able to hit. <br>
+A system will be designed to adhere to the detailed discussions of the timelines and milestones the project should be able to hit. <br>
 It will include all the deadlines so there is transparency between both parties for agreed proposition.
 
 <br>
-![](https://drive.google.com/uc?export=view&id=1pgjGAeoPWoCCAB6lv45j6fO1AwJKwhY2)
+<img src = "https://drive.google.com/uc?export=view&id=1pgjGAeoPWoCCAB6lv45j6fO1AwJKwhY2">
+
+<br>
+<br>
+<b> Budget </b> <br>
+<br>
+Cover the costs of implementation. It’s also important to include a projection of project maintenance costs post-implementation. <br>
+<br>
+<img src = "https://drive.google.com/uc?export=view&id=1xDPMae41-JeTsmwX0jkNhF9eVDwwxzAn">
+
+<br>
+<br>
+<b> Appendix </b>
+<br>
+<img src="https://brucejenkinsinsurance.com/images/dividers/Blue-Line-Divider.png" height = "40" width = "1000">
+<br>
+<a href = "https://www.mind-alliance.com/case-studies"> Our Successful Projects </a> <br>
+<br>
+<img src = "https://drive.google.com/uc?export=view&id=1BHO7irEVJH0CRs_oMa2kyovkmSBd0KB7">
