@@ -171,7 +171,7 @@ It will include all the deadlines so there is transparency between both parties 
 Outlined is a generic demo of how the costs of implementation will be covered. <br>
 It’s also important to include a projection of project maintenance costs post-implementation. <br>
 <br>
-<img src = "https://drive.google.com/uc?export=view&id=1xDPMae41-JeTsmwX0jkNhF9eVDwwxzAn">
+<img src = "https://github.com/reach2nik/mind-alliance/blob/master/images/Budget.PNG">
 
 <br>
 <br>
