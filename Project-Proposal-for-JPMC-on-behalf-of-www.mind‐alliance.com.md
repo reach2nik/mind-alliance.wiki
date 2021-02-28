@@ -112,7 +112,7 @@ The simplest way to do this is to identify your 4W’s (Who, What, When, Where).
 1. Who is the user? (This helps us in identifying the user and the information to be shared)
 <br>
 <br>
-<img src = "https://drive.google.com/uc?export=view&id=1e55L1doetCC8FN1z-pLuX8BRXpMpd8oT" align = "center">
+<img src = "https://drive.google.com/uc?export=view&id=1e55L1doetCC8FN1z-pLuX8BRXpMpd8oT" align="center">
 <br>
 <br>
 2. What is the intention/motivation behind the bot? (It ensures we do not steer away from the original ask)
