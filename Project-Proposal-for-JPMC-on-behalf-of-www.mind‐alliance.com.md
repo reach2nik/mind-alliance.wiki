@@ -98,6 +98,47 @@ This data will then be used as a baseline to build bots which on a high-level wi
 
 <br>
 <br>
+<b> A simple low-key Blueprint of our solution </b>
+<br>
+<img src="https://brucejenkinsinsurance.com/images/dividers/Blue-Line-Divider.png" height = "40" width = "1000">
+<br>
+Step 1: Information Lineup <br>
+<br>
+The first step is to identify information that the user expects and layout the hierarchy from the problem statement.
+<br>
+The simplest way to do this is to identify your 4W’s (Who, What, When, Where).
+<br>
+<br>
+1. Who is the user? (This helps us in identifying the user and the information to be shared)
+<br>
+<br>
+<img src = "https://drive.google.com/uc?export=view&id=1e55L1doetCC8FN1z-pLuX8BRXpMpd8oT" align = "center">
+<br>
+<br>
+2. What is the intention/motivation behind the bot? (It ensures we do not steer away from the original ask)
+<br>
+<br>
+<img src = "https://drive.google.com/uc?export=view&id=1m_xRTFfLMasAWlNwUvOclAup0Y4sLUuO" align = "center">
+<br>
+<br>
+<br>
+3. When will the bot be used? (It helps us to identify the user motivation)
+<br>
+<br>
+<img src = "https://drive.google.com/uc?export=view&id=1qlxTpD20DVoEXXj6wh1n6CJvOHTpd_tN" align = "center">
+<br>
+<br>
+4. Where will the bot be used? (This assists with the workflow and aspects such as screen orientation, user view etc)
+<br>
+<br>
+<img src = "https://drive.google.com/uc?export=view&id=1zlL9GywUpXNAG6k9Hk9JNkjfKv04sqtK" align = "center">
+<br>
+<br>
+
+The demo line-up the 4 W’s such as above will be used to cover all the customer queries through a automated system <br>
+which will significantly reduce human intervention, increase productivity and save costs.
+<br>
+<br>
 
 <b> Next Steps </b>
 <br>
@@ -127,7 +168,8 @@ It will include all the deadlines so there is transparency between both parties 
 <br>
 <b> Budget </b> <br>
 <br>
-Cover the costs of implementation. It’s also important to include a projection of project maintenance costs post-implementation. <br>
+Outlined is a generic demo of how the costs of implementation will be covered. <br>
+It’s also important to include a projection of project maintenance costs post-implementation. <br>
 <br>
 <img src = "https://drive.google.com/uc?export=view&id=1xDPMae41-JeTsmwX0jkNhF9eVDwwxzAn">
 
